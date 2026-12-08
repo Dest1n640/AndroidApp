@@ -1,0 +1,38 @@
+{
+  "Иркутск": {
+    "coord": {"lat": 52.29, "lon": 104.28},
+    "main": {"temp": -8},
+    "weather": [{"description": "Ясно"}],
+    "wind": {"deg": 315}
+  },
+  "Москва": {
+    "coord": {"lat": 55.75, "lon": 37.62},
+    "main": {"temp": 4},
+    "weather": [{"description": "Облачно"}],
+    "wind": {"deg": 225}
+  },
+  "Санкт-Петербург": {
+    "coord": {"lat": 59.93, "lon": 30.33},
+    "main": {"temp": 2},
+    "weather": [{"description": "Небольшой дождь"}],
+    "wind": {"deg": 270}
+  },
+  "Новосибирск": {
+    "coord": {"lat": 55.04, "lon": 82.92},
+    "main": {"temp": -5},
+    "weather": [{"description": "Небольшой снег"}],
+    "wind": {"deg": 45}
+  },
+  "Красноярск": {
+    "coord": {"lat": 56.01, "lon": 92.87},
+    "main": {"temp": -3},
+    "weather": [{"description": "Пасмурно"}],
+    "wind": {"deg": 180}
+  },
+  "Улан-Удэ": {
+    "coord": {"lat": 51.83, "lon": 107.61},
+    "main": {"temp": -11},
+    "weather": [{"description": "Малооблачно"}],
+    "wind": {"deg": 90}
+  }
+}

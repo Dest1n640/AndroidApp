@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Погода</string>
+    <string name="city">Город</string>
+    <string name="temperature_scale">Шкала температуры</string>
+    <string name="celsius">°C</string>
+    <string name="fahrenheit">°F</string>
+    <string name="temperature_celsius">%1$.1f °C</string>
+    <string name="temperature_fahrenheit">%1$.1f °F</string>
+    <string name="show_wind">Показывать направление ветра</string>
+    <string name="wind_direction">Направление ветра: %1$s (%2$d°)</string>
+    <string name="wind_unknown">Направление ветра неизвестно</string>
+    <string name="source_sample">Пример из приложения</string>
+    <string name="source_loading">Обновляем погоду… Показан пример</string>
+    <string name="source_unavailable">Не удалось обновить погоду. Показан пример</string>
+    <string name="source_online">Данные OpenWeatherMap</string>
+
+    <string-array name="cities">
+        <item>Иркутск</item>
+        <item>Москва</item>
+        <item>Санкт-Петербург</item>
+        <item>Новосибирск</item>
+        <item>Красноярск</item>
+        <item>Улан-Удэ</item>
+    </string-array>
+
+    <string-array name="wind_directions">
+        <item>С</item>
+        <item>СВ</item>
+        <item>В</item>
+        <item>ЮВ</item>
+        <item>Ю</item>
+        <item>ЮЗ</item>
+        <item>З</item>
+        <item>СЗ</item>
+    </string-array>
+</resources>
