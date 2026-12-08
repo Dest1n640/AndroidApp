@@ -1,3 +1,38 @@
 <resources>
-    <string name="app_name">14_Cryptocurrency</string>
+    <string name="app_name">Котировки</string>
+    <string name="crypto_currency">Криптовалюта</string>
+    <string name="fiat_currency">Фиатная валюта</string>
+    <string name="refresh_quote">Обновить котировку</string>
+    <string name="refresh_interval">Интервал автообновления</string>
+    <string name="choose_pair">Выберите валюты и обновите котировку.</string>
+    <string name="loading">Загрузка котировки…</string>
+    <string name="key_required">Добавьте COINDESK_API_KEY в local.properties и пересоберите приложение.</string>
+    <string name="key_rejected">CoinDesk отклонил API-ключ.</string>
+    <string name="rate_limited">CoinDesk ограничил частоту запросов.</string>
+    <string name="quote_failed">Не удалось загрузить котировку.</string>
+    <string name="quote_value">1 %1$s = %2$s %3$s</string>
+    <string name="history_title">История котировок</string>
+    <string name="history_entry">%1$s  ·  %2$s</string>
+
+    <string-array name="crypto_symbols" translatable="false">
+        <item>ETH</item>
+        <item>BTC</item>
+        <item>SOL</item>
+    </string-array>
+    <string-array name="fiat_symbols" translatable="false">
+        <item>USD</item>
+        <item>EUR</item>
+    </string-array>
+    <string-array name="interval_labels">
+        <item>Автообновление выключено</item>
+        <item>Каждые 15 секунд</item>
+        <item>Каждые 30 секунд</item>
+        <item>Каждую минуту</item>
+    </string-array>
+    <integer-array name="interval_seconds">
+        <item>0</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+    </integer-array>
 </resources>
