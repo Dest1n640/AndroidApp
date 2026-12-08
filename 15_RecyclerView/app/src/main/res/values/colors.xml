@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <array name="palette">
+        <item>#F5B7B1</item>
+        <item>#F8C0A8</item>
+        <item>#F9D4A8</item>
+        <item>#FDE2A7</item>
+        <item>#FCEDB1</item>
+        <item>#E9EDAF</item>
+        <item>#D4E7A8</item>
+        <item>#BDE0AE</item>
+        <item>#A9DDB8</item>
+        <item>#A9E0D0</item>
+        <item>#ACE2E2</item>
+        <item>#ADD9ED</item>
+        <item>#B6CCF1</item>
+        <item>#C0C4EE</item>
+        <item>#CFC1EB</item>
+        <item>#DEC0E9</item>
+        <item>#EBC0E1</item>
+        <item>#F1BDD0</item>
+    </array>
 </resources>

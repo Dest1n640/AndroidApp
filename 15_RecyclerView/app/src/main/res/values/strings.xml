@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">15_RecyclerView</string>
+    <string name="app_name">Палитра</string>
+    <string name="color_code" translatable="false">#%06X</string>
 </resources>
