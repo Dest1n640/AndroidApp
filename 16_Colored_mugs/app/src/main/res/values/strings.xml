@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Цветные кружки</string>
+    <string name="game_hint">Перетащите кружок в лузу того же цвета</string>
+    <string name="game_finished">Игра закончена!</string>
+</resources>
